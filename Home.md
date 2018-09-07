@@ -20,7 +20,7 @@ By clicking on the filter shaped icon/object on the top-left corner of the app a
 
 ## Context Menu
 
-By right clicking on the Leaflet geographical map a context menu is shown (on the right side for desktop app and window menu for mobile). The shown Options will trigger the following behaviors:
+By right clicking on the [Leaflet](https://leafletjs.com/) geographical map a context menu is shown (on the right side for desktop app and window menu for mobile). The shown Options will trigger the following behaviors:
 
 * **Add Marker** -- I will leave this to your imagination. It does some magic indeed. If the back-end server is unable to fulfill the request a error toast (ham, cheese and mushrooms) is shown.
 
