@@ -24,10 +24,10 @@ By right clicking on the [Leaflet](https://leafletjs.com/) geographical map a co
 
 * **Add Marker** -- I will leave this to your imagination. It does some magic indeed. If the back-end server is unable to fulfill the request a error toast (ham, cheese and mushrooms) is shown.
 
-* **Select Area** -- Similarly the side-menu functionalities this option will retrieve those marker contained in the area you have specified (the big-red-editable circle that is shown on clickin'on it)
+* **Select Area** -- Similarly the side-menu functionalities this option will retrieve those marker contained in the area you have specified ([the big-red-editable circle powered by](https://github.com/Leaflet/Leaflet.draw) that is shown on clickin'on it).
 
 * **Clear [Insert Here Coins]** -- Well, it cleans. What else?
 
-* **Heatmap** / **Markers** -- This options switches between heatmap ([simpleheat.js](https://github.com/mourner/simpleheat) and [leaflet.heat](https://github.com/Leaflet/Leaflet.heat)) and marker visualization;
+* **Heatmap** / **Markers** -- This options switches between heatmap ([simpleheat.js](https://github.com/mourner/simpleheat) and [leaflet.heat](https://github.com/Leaflet/Leaflet.heat)) and marker visualization.
 
 That's all folks... .o/
