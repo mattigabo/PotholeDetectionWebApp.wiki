@@ -1,0 +1,33 @@
+# A Pothole Compendium!
+
+Welcome visitors, this nice and cozy Wiki will shortly explain the various functionality of the Compendium Web Application.
+
+## Coordinates Display
+
+When clicking (left or right) an overlay in the right corner of the page will be displayed showing the geographical coordinates of the click. Clicking this time on the coordinates overlay, such coordinates will be copied to your clip-board!
+
+**The copied format will be "lng E, lat N"**
+
+## Filters Menu
+
+By clicking on the filter shaped icon/object on the top-left corner of the app a side-menu will shown. There you can find various options like:
+
+* Retrieve the known pothole markers by place (Country, Region/State, County/Province, Town/City, and Road) -- **Fields are mutually required in a descending order (top to bottom)**
+
+* Retrieve the known pothole markers near (default in a 100 meters distance) a route from a specified place to another.
+
+* Some graphical layers display options: choose which markers to set visible: User Defined, Fetched from our REST Service, etc.
+
+## Context Menu
+
+By right clicking on the Leaflet geographical map a context menu is shown (on the right side for desktop app and window menu for mobile). The shown Options will trigger the following behaviors:
+
+* **Add Marker** -- I will leave this to your imagination. It does some magic indeed. If the back-end server is unable to fulfill the request a error toast (ham, cheese and mushrooms) is shown.
+
+* **Select Area** -- Similarly the side-menu functionalities this option will retrieve those marker contained in the area you have specified (the big-red-editable circle that is shown on clickin'on it)
+
+* **Clear [Insert Here Coins]** -- Well, it cleans. What else?
+
+* **Heatmap** / **Markers** -- This options switches between heatmap ([simpleheat.js](https://github.com/mourner/simpleheat) and [leaflet.heat](https://github.com/Leaflet/Leaflet.heat)) and marker visualization;
+
+That's all folks... .o/
