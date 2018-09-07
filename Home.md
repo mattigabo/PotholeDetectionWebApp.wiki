@@ -1,6 +1,6 @@
 # A Pothole Compendium!
 
-Welcome visitors, this nice and cozy Wiki will shortly explain the various functionality of the Compendium Web Application.
+Welcome visitors, this nice and cozy Wiki will shortly explain the various functionalities of this Web Compendium Application.
 
 ## Coordinates Display
 
