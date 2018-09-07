@@ -31,3 +31,5 @@ By right clicking on the [Leaflet](https://leafletjs.com/) geographical map a co
 * **Heatmap** / **Markers** -- This options switches between heatmap ([simpleheat.js](https://github.com/mourner/simpleheat) and [leaflet.heat](https://github.com/Leaflet/Leaflet.heat)) and marker visualization.
 
 That's all folks... .o/
+
+A\\C
