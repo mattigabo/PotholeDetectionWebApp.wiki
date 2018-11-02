@@ -16,7 +16,11 @@ By clicking on the filter shaped icon/object on the top-left corner of the app a
 
 * Retrieve the known pothole markers near (default in a 100 meters distance) a route from a specified place to another.
 
-* Some graphical layers display options: choose which markers to set visible: User Defined, Fetched from our REST Service, etc.
+* Some graphical layers display options: choose which markers to set visible: 
+  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/src/assets/86cbff.png) **User Defined**; 
+  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/src/assets/ff8f83.png) **Fetched from our REST Service**;
+  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/src/assets/87cd78.png) **Route Markers**;
+  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/src/assets/87cd78.png) **Default Markers**. 
 
 ## Context Menu
 
