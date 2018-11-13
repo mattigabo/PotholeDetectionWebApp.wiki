@@ -18,10 +18,10 @@ By clicking on the filter shaped icon/object on the top-left corner of the app a
 
 * Some graphical layers display options: choose which markers or layers to set visible: 
   + **Route Layer** -> layer where the searched route will be drawn;
-  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/src/assets/86cbff.png) **User Defined** -> Marker added by the user in the current session;
-  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/src/assets/ff8f83.png) **Fetched from our REST Service** -> Marker loaded after a filter operation or selected by the selection tool;
-  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/src/assets/87cd78.png) **Default Markers** -> Marker previously added in the system and loaded at the app boot up from the REST service; 
-  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/src/assets/userpositioncolor.png) **User Position** -> Marker that display the user position when the geolocation informations are available.
+  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/res/user.png) **User Defined** -> Marker added by the user in the current session;
+  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/res/fetched.png) **Fetched from our REST Service** -> Marker loaded after a filter operation or selected by the selection tool;
+  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/res/default.png) **Default Markers** -> Marker previously added in the system and loaded at the app boot up from the REST service; 
+  + ![alt text](https://github.com/mattigabo/PotholeDetectionWebApp/blob/master/res/userpositioncolor.png) **User Position** -> Marker that display the user position when the geolocation informations are available.
 ## Context Menu
 
 By right clicking (long press on mobile) on the [Leaflet](https://leafletjs.com/) geographical map a context menu is shown (on the right side for desktop app and window menu for mobile). The shown Options will trigger the following behaviors:
