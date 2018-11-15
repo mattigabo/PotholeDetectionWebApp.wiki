@@ -34,6 +34,10 @@ By right clicking (long press on mobile) on the [Leaflet](https://leafletjs.com/
 
 * **Heatmap** / **Markers** -- This options switches between heatmap ([simpleheat.js](https://github.com/mourner/simpleheat) and [leaflet.heat](https://github.com/Leaflet/Leaflet.heat)) and marker visualization.
 
+## Popup window
+
+When you click on a pothole marker a popup window will appear on the screen. On this window will be displayed detailed information regarding the localization of the road deformation (such as Country, Region, County, etc...). Moreover in the same window there is the possibility to comment the pothole and confirm its existence if added by other user. 
+
 That's all folks... .o/
 
 Alessandro Cevoli & Matteo Gabellini
